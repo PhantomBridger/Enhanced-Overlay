@@ -9,7 +9,7 @@ import io.github.phantombridger.enhancedoverlay.config.ConfigScreen;
 @Mixin(PlayerTabOverlay.class)
 public class TablistMixin {
     @ModifyArg(
-            method = "extractRenderState",
+            method = "extractContents",
             at = @At(
                     value = "INVOKE",
                     target = "Lnet/minecraft/client/gui/GuiGraphicsExtractor;fill(IIIII)V",
@@ -25,7 +25,7 @@ public class TablistMixin {
         };
     }
     @ModifyArg(
-            method = "extractRenderState",
+            method = "extractContents",
             at = @At(
                     value = "INVOKE",
                     target = "Lnet/minecraft/client/gui/GuiGraphicsExtractor;fill(IIIII)V",
@@ -41,7 +41,7 @@ public class TablistMixin {
         };
     }
     @ModifyArg(
-            method = "extractRenderState",
+            method = "extractContents",
             at = @At(
                     value = "INVOKE",
                     target = "Lnet/minecraft/client/gui/GuiGraphicsExtractor;fill(IIIII)V",
@@ -57,7 +57,7 @@ public class TablistMixin {
         };
     }
     @ModifyArg(
-            method = "extractRenderState",
+            method = "extractContents",
             at = @At(
                     value = "INVOKE",
                     target = "Lnet/minecraft/client/gui/GuiGraphicsExtractor;fill(IIIII)V",

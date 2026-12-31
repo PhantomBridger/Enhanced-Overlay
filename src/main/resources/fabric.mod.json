@@ -27,10 +27,10 @@
 		"enhanced-overlay.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.5",
-		"minecraft": "~26.3",
+		"fabricloader": ">=0.20.0",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*",
-		"yet_another_config_lib_v3": ">=3.9.6"
+		"yet_another_config_lib_v3": ">=3.9.12"
 	}
 }
